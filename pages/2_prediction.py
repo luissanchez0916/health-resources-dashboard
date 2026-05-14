@@ -534,7 +534,7 @@ def color_r2(val):
 styled_comp = (
     comp_df.style
     .apply(highlight_best, axis=1)
-    .applymap(color_r2, subset=["R²"])
+    .map(color_r2, subset=["R²"])
 )
 
 st.dataframe(styled_comp, use_container_width=True, hide_index=True)
