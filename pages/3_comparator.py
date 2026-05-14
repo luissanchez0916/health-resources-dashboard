@@ -406,8 +406,8 @@ def style_trend(val):
 styled = (
     stats_df.style
     .apply(style_rows, axis=1)
-    .applymap(style_avg, subset=["Avg (vs global)"])
-    .applymap(style_trend, subset=["Trend"])
+    .map(style_avg, subset=["Avg (vs global)"])
+    .map(style_trend, subset=["Trend"])
 )
 
 st.dataframe(styled, use_container_width=True, hide_index=True)
